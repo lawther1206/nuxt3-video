@@ -1,0 +1,19 @@
+{
+  "extends": "./.nuxt/tsconfig.json",
+  "compilerOptions": {
+    // 确保 types 包含必要的类型
+    "types": [
+      "vant",
+      "node",
+      "nuxt/app",      // Nuxt 应用类型
+      "@vue/runtime-core"  // Vue 运行时类型
+    ]
+  },
+  "include": [
+    "app/**/*.ts",
+    "app/**/*.vue", 
+    "server/**/*.ts",
+    "nuxt.config.ts",
+    ".nuxt/**/*.d.ts"  // 确保包含 Nuxt 生成的类型
+  ]
+}
